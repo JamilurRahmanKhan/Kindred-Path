@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "surface-container-highest": "#eae8df",
+              "surface-bright": "#fbffe0",
+              "surface-container": "#f6f3ed",
+              "on-tertiary-container": "#2c6100",
+              "on-tertiary-fixed-variant": "#326c00",
+              "tertiary": "#377205",
+              "inverse-surface": "#0e0e0c",
+              "surface-container-lowest": "#ffffff",
+              "on-primary-fixed-variant": "#006262",
+              "tertiary-fixed-dim": "#a8ed78",
+              "on-primary": "#ffffff",
+              "outline": "#818179",
+              "surface-container-low": "#fcf9f4",
+              "primary-dim": "#006362",
+              "inverse-on-surface": "#9f9d99",
+              "tertiary-fixed": "#b6fb84",
+              "on-secondary": "#ffffff",
+              "on-primary-container": "#005857",
+              "primary": "#00706f",
+              "secondary-dim": "#8b4500",
+              "on-secondary-fixed-variant": "#904800",
+              "surface-tint": "#00706f",
+              "tertiary-container": "#b6fb84",
+              "surface-container-high": "#f0eee6",
+              "on-tertiary": "#ffffff",
+              "on-primary-fixed": "#004343",
+              "surface-dim": "#e4e3d8",
+              "primary-fixed": "#92ecea",
+              "primary-container": "#92ecea",
+              "on-surface": "#383832",
+              "secondary": "#9d4f00",
+              "secondary-fixed": "#ffdcc5",
+              "error": "#b33938",
+              "surface": "#fbffe0",
+              "inverse-primary": "#9ef8f6",
+              "on-secondary-container": "#814000",
+              "on-error": "#ffffff",
+              "surface-variant": "#eae8df",
+              "on-secondary-fixed": "#653100",
+              "secondary-fixed-dim": "#ffcaa6",
+              "error-dim": "#70030f",
+              "on-tertiary-fixed": "#224c00",
+              "secondary-container": "#ffdcc5",
+              "tertiary-dim": "#2e6400",
+              "outline-variant": "#bab9b1",
+              "on-error-container": "#65000b",
+              "error-container": "#f56965",
+              "on-background": "#383832",
+              "on-surface-variant": "#65655e",
+              "background": "#fbffe0",
+              "primary-fixed-dim": "#84dedc"
+            },
+            fontFamily: {
+              "headline": ["Manrope"],
+              "body": ["Plus Jakarta Sans"],
+              "label": ["Plus Jakarta Sans"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      }
+      .editorial-shadow {
+        box-shadow: 0 40px 40px -15px rgba(56, 56, 50, 0.06);
+      }
+    </style>
+<link href="assets/shared.css" rel="stylesheet"/><script defer="True" src="assets/shared.js"></script></head>
+<body class="bg-surface font-body text-on-surface antialiased"><header class="site-header"><nav class="flex justify-between items-center w-full px-8 py-5 max-w-[1440px] mx-auto gap-4"><a class="text-2xl font-black text-[#0E7C7B] tracking-tighter font-headline shrink-0" href="index.html">Kindred Path</a><div class="desktop-only hidden md:flex items-center gap-6 lg:gap-8"><a class="relative font-headline font-bold tracking-tight text-sm uppercase text-stone-600 hover:text-[#0E7C7B] transition-colors" href="index.html">Home</a><a class="relative font-headline font-bold tracking-tight text-sm uppercase text-stone-600 hover:text-[#0E7C7B] transition-colors active-link" href="about.html">About</a><a class="relative font-headline font-bold tracking-tight text-sm uppercase text-stone-600 hover:text-[#0E7C7B] transition-colors" href="causes.html">Causes</a><a class="relative font-headline font-bold tracking-tight text-sm uppercase text-stone-600 hover:text-[#0E7C7B] transition-colors" href="impact.html">Impact</a><a class="relative font-headline font-bold tracking-tight text-sm uppercase text-stone-600 hover:text-[#0E7C7B] transition-colors" href="events.html">Events</a><a class="relative font-headline font-bold tracking-tight text-sm uppercase text-stone-600 hover:text-[#0E7C7B] transition-colors" href="news.html">News</a><a class="relative font-headline font-bold tracking-tight text-sm uppercase text-stone-600 hover:text-[#0E7C7B] transition-colors" href="get-involved.html">Get Involved</a></div><div class="desktop-only hidden md:flex items-center gap-3 lg:gap-4 font-headline font-bold tracking-tight text-sm uppercase"><a class="px-5 py-2 text-stone-600 hover:bg-teal-50/60 transition-all rounded-full" href="get-involved.html">Volunteer</a><a class="px-6 py-2 bg-gradient-to-br from-primary to-primary-dim text-white rounded-full transition-all duration-300 active:scale-95 shadow-lg shadow-primary/20" href="donate.html">Donate</a></div><div class="mobile-only flex items-center gap-2 md:hidden"><a class="px-4 py-2 bg-gradient-to-br from-primary to-primary-dim text-white rounded-full font-headline font-bold tracking-tight text-xs uppercase" href="donate.html">Donate</a><button aria-expanded="false" aria-label="Toggle navigation menu" class="w-11 h-11 rounded-full bg-surface-container flex flex-col items-center justify-center gap-[5px] shadow-sm" data-menu-toggle="" type="button"><span class="hamburger-line block w-5 h-0.5 bg-on-surface rounded-full"></span><span class="hamburger-line block w-5 h-0.5 bg-on-surface rounded-full"></span><span class="hamburger-line block w-5 h-0.5 bg-on-surface rounded-full"></span></button></div></nav><div class="mobile-nav-panel md:hidden px-4 pb-4 max-w-[1440px] mx-auto" data-mobile-nav=""><div class="bg-surface/90 rounded-[1.5rem] p-3 flex flex-col gap-2 shadow-[0_30px_50px_-30px_rgba(56,56,50,.18)]"><a class="px-4 py-3 rounded-2xl font-headline font-bold tracking-tight text-sm uppercase text-on-surface hover:bg-surface-container transition-colors" href="index.html">Home</a><a class="px-4 py-3 rounded-2xl font-headline font-bold tracking-tight text-sm uppercase text-white bg-primary transition-colors" href="about.html">About</a><a class="px-4 py-3 rounded-2xl font-headline font-bold tracking-tight text-sm uppercase text-on-surface hover:bg-surface-container transition-colors" href="causes.html">Causes</a><a class="px-4 py-3 rounded-2xl font-headline font-bold tracking-tight text-sm uppercase text-on-surface hover:bg-surface-container transition-colors" href="impact.html">Impact</a><a class="px-4 py-3 rounded-2xl font-headline font-bold tracking-tight text-sm uppercase text-on-surface hover:bg-surface-container transition-colors" href="events.html">Events</a><a class="px-4 py-3 rounded-2xl font-headline font-bold tracking-tight text-sm uppercase text-on-surface hover:bg-surface-container transition-colors" href="news.html">News</a><a class="px-4 py-3 rounded-2xl font-headline font-bold tracking-tight text-sm uppercase text-on-surface hover:bg-surface-container transition-colors" href="get-involved.html">Get Involved</a><a class="px-4 py-3 rounded-2xl font-headline font-bold tracking-tight text-sm uppercase text-on-surface hover:bg-surface-container transition-colors" href="donate.html">Donate</a></div></div></header>
+<!-- TopNavBar -->
+
+<main>
+<!-- Hero Section -->
+<section class="relative px-8 pt-20 pb-32 max-w-[1440px] mx-auto overflow-hidden">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-end">
+<div class="lg:col-span-7">
+<nav aria-label="Breadcrumb" class="flex mb-8 text-on-surface-variant font-label text-sm font-medium tracking-wide">
+<span>Home</span>
+<span class="mx-3 opacity-30">/</span>
+<span class="text-primary">Our Journey</span>
+</nav>
+<h1 class="font-headline text-6xl md:text-8xl font-extrabold tracking-tighter leading-[0.9] text-on-surface mb-8">
+                        The Living <br/> <span class="text-primary italic font-serif pr-4">Archive</span> of Hope.
+                    </h1>
+<p class="font-body text-xl md:text-2xl text-on-surface-variant max-w-xl leading-relaxed">
+                        Kindred Path is a global movement dedicated to weaving together the threads of human resilience into a tapestry of sustainable impact.
+                    </p>
+</div>
+<div class="lg:col-span-5 relative">
+<div class="aspect-[4/5] rounded-xl overflow-hidden shadow-2xl rotate-2 hover:rotate-0 transition-transform duration-700 group">
+<img class="w-full h-full object-cover grayscale-[20%] group-hover:grayscale-0 transition-all duration-500" data-alt="Candid photograph of a diverse community gathering in a sunlit outdoor garden, warm natural lighting, editorial humanitarian style" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCoJQV8zJgSurHox62J6qWhymo375eNNivcohf36aiQsYaSRL7p2nCErfZnK4AgY7wPjy9cQCNGgLRpqqTUWQchsbwXAvEwiNC5NtvU7TX2AdvoPvtCkgFwIsvMUCGtIF_sQ4szNBdGXFsNh5H8JUy8KT-x08FYzFg8fD-3UWqyZXaM80zKtq4Kj0UWL5C9jZxFGsLJw-UGv3VsAjW50k4LbvwW6YjJiHIn7Rgn6kdoHUZzYS80X6IzyPcqgs_gz4FoOYGCX63YLBU"/>
+<div class="absolute bottom-6 left-6 right-6 p-6 bg-surface/70 backdrop-blur-md rounded-xl">
+<p class="font-label text-xs uppercase tracking-widest text-primary font-bold mb-1">Established 2012</p>
+<p class="font-body text-sm font-medium">Documenting 12 years of community-led transformation across 42 nations.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Our Story (Asymmetric Layout) -->
+<section class="bg-surface-container-low py-32 px-8">
+<div class="max-w-[1440px] mx-auto grid grid-cols-1 lg:grid-cols-2 gap-24 items-center">
+<div class="order-2 lg:order-1">
+<img class="rounded-xl shadow-xl w-full aspect-video object-cover" data-alt="Wide angle shot of a group of volunteers working in a rural community development project under soft morning light" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA1vXkeN0pc-57JoYa6g_PMsRPLCsWZOcW7U6NevB6uYCUk2p0mXQ33d3w8V0DBMxOH7k-kCJFudtdC8pJ_VwC7wJbF1HZyy2WzmVrNe35CMl4pxBIQhS8JdesQHPqaZGd8MRpv1Q4GfxrZtBxZ5Nn6jAzscHb1uQcaniwWQDbmEvbUM05brwrpx_hIOLYljneeiJLTbGnfF70JwZd1yXRnKW3qI9sLyn1yI21NhjL0wwTJphDhzs2sbh_9FMNsJWJe7QVtvNpsbEU"/>
+</div>
+<div class="order-1 lg:order-2 space-y-8">
+<div class="inline-block px-4 py-1 bg-tertiary-container text-on-tertiary-container rounded-full text-xs font-bold uppercase tracking-widest">
+                        Origins
+                    </div>
+<h2 class="font-headline text-4xl md:text-5xl font-bold tracking-tight text-on-surface">Born from a simple belief: Humanity is a collective responsibility.</h2>
+<div class="space-y-6 text-on-surface-variant text-lg leading-relaxed">
+<p>Our story began in a small community library where three founders realized that the most powerful tool for change wasn't just capital—it was connection. They saw how isolated efforts often faded, while shared paths led to permanent shifts.</p>
+<p>Today, Kindred Path operates as a bridge, connecting localized wisdom with global resources, ensuring that every story of impact is archived and every lesson is shared.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Mission & Vision Cards -->
+<section class="py-32 px-8 max-w-[1440px] mx-auto">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+<div class="p-12 bg-surface-container rounded-xl flex flex-col justify-between items-start space-y-12">
+<span class="material-symbols-outlined text-5xl text-primary" data-icon="auto_awesome">auto_awesome</span>
+<div>
+<h3 class="font-headline text-3xl font-bold mb-4">Our Mission</h3>
+<p class="text-on-surface-variant text-lg leading-relaxed">To catalyze community-driven solutions by providing the infrastructure of trust, transparency, and collaborative storytelling.</p>
+</div>
+</div>
+<div class="p-12 bg-primary text-on-primary rounded-xl flex flex-col justify-between items-start space-y-12">
+<span class="material-symbols-outlined text-5xl" data-icon="visibility">visibility</span>
+<div>
+<h3 class="font-headline text-3xl font-bold mb-4">Our Vision</h3>
+<p class="opacity-90 text-lg leading-relaxed">A world where the path to progress is walked together, where impact is measured in lives changed rather than just dollars spent.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Core Values -->
+<section class="py-32 px-8 bg-surface">
+<div class="max-w-[1440px] mx-auto">
+<div class="mb-20 max-w-2xl">
+<h2 class="font-headline text-5xl font-bold tracking-tight mb-6">Guiding Principles</h2>
+<p class="text-on-surface-variant text-lg">Our values are not just words on a wall; they are the rhythmic pulse of our daily operations and long-term strategy.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-y-16 gap-x-12">
+<div class="space-y-4">
+<div class="w-12 h-1 bg-secondary rounded-full"></div>
+<h4 class="font-headline text-xl font-extrabold uppercase tracking-tighter">Compassion</h4>
+<p class="text-on-surface-variant leading-relaxed">We lead with empathy, ensuring our actions always honor the inherent dignity of every individual we serve.</p>
+</div>
+<div class="space-y-4">
+<div class="w-12 h-1 bg-primary rounded-full"></div>
+<h4 class="font-headline text-xl font-extrabold uppercase tracking-tighter">Radical Integrity</h4>
+<p class="text-on-surface-variant leading-relaxed">We operate with an open-book policy, inviting scrutiny and fostering a culture of absolute honesty.</p>
+</div>
+<div class="space-y-4">
+<div class="w-12 h-1 bg-tertiary rounded-full"></div>
+<h4 class="font-headline text-xl font-extrabold uppercase tracking-tighter">Sustainable Growth</h4>
+<p class="text-on-surface-variant leading-relaxed">We prioritize long-term ecological and social health over short-term visible wins.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Leadership Message -->
+<section class="py-32 px-8 bg-surface-container-high">
+<div class="max-w-[1440px] mx-auto grid grid-cols-1 lg:grid-cols-12 gap-16 items-center">
+<div class="lg:col-span-4">
+<div class="aspect-square rounded-full overflow-hidden border-8 border-surface-container-low shadow-2xl">
+<img class="w-full h-full object-cover" data-alt="Professional portrait of a mature woman with a warm, confident expression, soft studio lighting, neutral background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDWESecfvY-7lIYmufdxzdslSFHrUNhvSxDtklhY4ylDXzZhbXb361eCFBTqSx4jd__oTM5oi8cwcp92u0faj6Orygt8xKL_34GA9P5f53Qgef1UhByM17Tu9bbzb9MwziGgSICvG5KwlB8q2v4WtIvmyTnBGYVlPcBfO7u9Jgc0kRqsCDdOfoEmcj-Q02Suu2ZPbeXP9DKsRxRCO8vSY_QWzfrLM6z9fezRxGk4w-KyLyqmI4d5zMPOq4K69fhXWe2HMhbRGmYgSo"/>
+</div>
+</div>
+<div class="lg:col-span-8">
+<span class="material-symbols-outlined text-primary text-6xl mb-8" data-icon="format_quote">format_quote</span>
+<blockquote class="font-headline text-3xl md:text-4xl font-bold leading-tight mb-10 text-on-surface">
+                        "Real change isn't a destination; it's the rhythm of continuous care. At Kindred Path, we don't just fund projects; we cultivate ecosystems of hope that outlive our presence."
+                    </blockquote>
+<div>
+<p class="font-headline text-xl font-bold text-on-surface">Dr. Elena Thorne</p>
+<p class="text-on-surface-variant font-medium">Executive Director &amp; Co-Founder</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Milestones Timeline -->
+<section class="py-32 px-8 max-w-[1440px] mx-auto">
+<h2 class="font-headline text-4xl font-bold text-center mb-24">A Legacy in Motion</h2>
+<div class="relative space-y-12">
+<!-- Timeline Line -->
+<div class="hidden md:block absolute left-1/2 top-0 bottom-0 w-px bg-outline-variant -translate-x-1/2"></div>
+<div class="flex flex-col md:flex-row items-center gap-8 md:gap-0">
+<div class="w-full md:w-1/2 md:pr-16 md:text-right">
+<span class="font-headline text-4xl font-black text-primary/20">2012</span>
+<h4 class="font-bold text-xl mb-2">The Founding Seed</h4>
+<p class="text-on-surface-variant">First three pilot projects launched in rural Ethiopia, focusing on water security.</p>
+</div>
+<div class="relative z-10 w-4 h-4 rounded-full bg-primary border-4 border-surface shadow-md"></div>
+<div class="w-full md:w-1/2 md:pl-16"></div>
+</div>
+<div class="flex flex-col md:flex-row items-center gap-8 md:gap-0">
+<div class="w-full md:w-1/2 md:pr-16"></div>
+<div class="relative z-10 w-4 h-4 rounded-full bg-secondary border-4 border-surface shadow-md"></div>
+<div class="w-full md:w-1/2 md:pl-16">
+<span class="font-headline text-4xl font-black text-secondary/20">2017</span>
+<h4 class="font-bold text-xl mb-2">Global Expansion</h4>
+<p class="text-on-surface-variant">Reached 20 active countries and established the 'Living Archive' digital platform.</p>
+</div>
+</div>
+<div class="flex flex-col md:flex-row items-center gap-8 md:gap-0">
+<div class="w-full md:w-1/2 md:pr-16 md:text-right">
+<span class="font-headline text-4xl font-black text-tertiary/20">2023</span>
+<h4 class="font-bold text-xl mb-2">1M Lives Impacted</h4>
+<p class="text-on-surface-variant">Certified milestone of supporting over 1 million individuals through sustainable initiatives.</p>
+</div>
+<div class="relative z-10 w-4 h-4 rounded-full bg-tertiary border-4 border-surface shadow-md"></div>
+<div class="w-full md:w-1/2 md:pl-16"></div>
+</div>
+</div>
+</section>
+<!-- Stats Grid & Transparency -->
+<section class="bg-surface-container py-32 px-8">
+<div class="max-w-[1440px] mx-auto">
+<div class="grid grid-cols-1 lg:grid-cols-3 gap-12">
+<div class="lg:col-span-1 space-y-6">
+<h2 class="font-headline text-4xl font-bold">Unwavering Transparency</h2>
+<p class="text-on-surface-variant text-lg leading-relaxed">We believe you deserve to know exactly where your contributions go. 92% of all donations go directly to community programming.</p>
+<button class="flex items-center gap-2 text-primary font-bold hover:underline">
+                            View 2023 Annual Report
+                            <span class="material-symbols-outlined" data-icon="arrow_forward">arrow_forward</span>
+</button>
+</div>
+<div class="lg:col-span-2 grid grid-cols-2 gap-4">
+<div class="p-8 bg-surface rounded-xl editorial-shadow">
+<p class="font-headline text-5xl font-black text-primary mb-2">92%</p>
+<p class="font-label text-sm uppercase tracking-widest font-bold text-on-surface-variant">Program Direct</p>
+</div>
+<div class="p-8 bg-surface rounded-xl editorial-shadow">
+<p class="font-headline text-5xl font-black text-secondary mb-2">42</p>
+<p class="font-label text-sm uppercase tracking-widest font-bold text-on-surface-variant">Nations Active</p>
+</div>
+<div class="p-8 bg-surface rounded-xl editorial-shadow">
+<p class="font-headline text-5xl font-black text-tertiary mb-2">12k+</p>
+<p class="font-label text-sm uppercase tracking-widest font-bold text-on-surface-variant">Volunteers</p>
+</div>
+<div class="p-8 bg-surface rounded-xl editorial-shadow">
+<p class="font-headline text-5xl font-black text-primary-dim mb-2">A+</p>
+<p class="font-label text-sm uppercase tracking-widest font-bold text-on-surface-variant">Charity Rating</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Closing CTA -->
+<section class="py-32 px-8">
+<div class="max-w-[1440px] mx-auto bg-primary rounded-[2.5rem] p-12 md:p-24 text-center text-on-primary relative overflow-hidden">
+<!-- Background decorative element -->
+<div class="absolute top-0 right-0 w-64 h-64 bg-white/5 rounded-full -translate-y-1/2 translate-x-1/2 blur-3xl"></div>
+<h2 class="font-headline text-4xl md:text-6xl font-extrabold tracking-tighter mb-8 max-w-3xl mx-auto">Join the Path. Be a Part of the Archive.</h2>
+<p class="text-xl md:text-2xl mb-12 opacity-90 max-w-2xl mx-auto">Your journey of impact starts with a single step. Help us write the next chapter of human resilience.</p>
+<div class="flex flex-col sm:flex-row gap-6 justify-center">
+<button class="px-10 py-5 bg-surface text-primary rounded-full font-headline text-lg font-bold shadow-xl hover:scale-105 transition-all">Make a Donation</button>
+<button class="px-10 py-5 border-2 border-primary-fixed text-on-primary rounded-full font-headline text-lg font-bold hover:bg-white/10 transition-all">Join Our Community</button>
+</div>
+</div>
+</section>
+<footer class="site-footer bg-surface-container-low py-16" id="contact"><div class="max-w-[1440px] mx-auto px-8"><div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start"><div class="lg:col-span-4"><a class="text-2xl font-black text-[#0E7C7B] tracking-tighter font-headline inline-block mb-5" href="index.html">Kindred Path</a><p class="text-on-surface-variant max-w-md leading-relaxed">A demo NGO website front end built as a unified, responsive experience with a shared navigation, consistent footer, and connected detail pages.</p><div class="flex flex-wrap gap-3 mt-6"><a class="px-5 py-2 bg-gradient-to-br from-primary to-primary-dim text-white rounded-full font-headline font-bold text-sm uppercase tracking-tight" href="donate.html">Donate</a><a class="px-5 py-2 bg-surface-container text-on-surface rounded-full font-headline font-bold text-sm uppercase tracking-tight" href="get-involved.html">Volunteer</a></div></div><div class="lg:col-span-8 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8"><div><h3 class="font-headline text-base font-extrabold mb-5">Explore</h3><ul class="space-y-3"><li><a class="text-stone-500" href="index.html">Home</a></li><li><a class="text-stone-500" href="about.html">About Us</a></li><li><a class="text-stone-500" href="causes.html">Our Causes</a></li><li><a class="text-stone-500" href="impact.html">Our Impact</a></li></ul></div><div><h3 class="font-headline text-base font-extrabold mb-5">Get Connected</h3><ul class="space-y-3"><li><a class="text-stone-500" href="events.html">Events &amp; Campaigns</a></li><li><a class="text-stone-500" href="news.html">News &amp; Updates</a></li><li><a class="text-stone-500" href="get-involved.html">Get Involved</a></li><li><a class="text-stone-500" href="donate.html">Donate</a></li></ul></div><div><h3 class="font-headline text-base font-extrabold mb-5">Featured Page</h3><ul class="space-y-3"><li><a class="text-stone-500" href="program-details.html">Program Details</a></li></ul></div></div></div><div class="mt-12 pt-6 text-sm text-on-surface-variant flex flex-col md:flex-row gap-3 md:items-center md:justify-between"><p>© 2026 Kindred Path. Demo frontend project.</p><p>Email: hello@kindredpath.org · Phone: +880 1234-567890</p></div></div></footer></main>
+<!-- Footer -->
+
+</body></html>

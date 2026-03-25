@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&amp;family=Plus+Jakarta+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "surface-container-highest": "#eae8df",
+              "surface-bright": "#fbffe0",
+              "surface-container": "#f6f3ed",
+              "on-tertiary-container": "#2c6100",
+              "on-tertiary-fixed-variant": "#326c00",
+              "tertiary": "#377205",
+              "inverse-surface": "#0e0e0c",
+              "surface-container-lowest": "#ffffff",
+              "on-primary-fixed-variant": "#006262",
+              "tertiary-fixed-dim": "#a8ed78",
+              "on-primary": "#ffffff",
+              "outline": "#818179",
+              "surface-container-low": "#fcf9f4",
+              "primary-dim": "#006362",
+              "inverse-on-surface": "#9f9d99",
+              "tertiary-fixed": "#b6fb84",
+              "on-secondary": "#ffffff",
+              "on-primary-container": "#005857",
+              "primary": "#00706f",
+              "secondary-dim": "#8b4500",
+              "on-secondary-fixed-variant": "#904800",
+              "surface-tint": "#00706f",
+              "tertiary-container": "#b6fb84",
+              "surface-container-high": "#f0eee6",
+              "on-tertiary": "#ffffff",
+              "on-primary-fixed": "#004343",
+              "surface-dim": "#e4e3d8",
+              "primary-fixed": "#92ecea",
+              "primary-container": "#92ecea",
+              "on-surface": "#383832",
+              "secondary": "#9d4f00",
+              "secondary-fixed": "#ffdcc5",
+              "error": "#b33938",
+              "surface": "#fbffe0",
+              "inverse-primary": "#9ef8f6",
+              "on-secondary-container": "#814000",
+              "on-error": "#ffffff",
+              "surface-variant": "#eae8df",
+              "on-secondary-fixed": "#653100",
+              "secondary-fixed-dim": "#ffcaa6",
+              "error-dim": "#70030f",
+              "on-tertiary-fixed": "#224c00",
+              "secondary-container": "#ffdcc5",
+              "tertiary-dim": "#2e6400",
+              "outline-variant": "#bab9b1",
+              "on-error-container": "#65000b",
+              "error-container": "#f56965",
+              "on-background": "#383832",
+              "on-surface-variant": "#65655e",
+              "background": "#fbffe0",
+              "primary-fixed-dim": "#84dedc"
+            },
+            fontFamily: {
+              "headline": ["Manrope"],
+              "body": ["Plus Jakarta Sans"],
+              "label": ["Plus Jakarta Sans"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            vertical-align: middle;
+        }
+        .glass-nav {
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+        }
+    </style>
+<link href="assets/shared.css" rel="stylesheet"/><script defer="True" src="assets/shared.js"></script></head>
+<body class="bg-surface text-on-surface font-body selection:bg-primary-container selection:text-on-primary-container antialiased"><header class="site-header"><nav class="flex justify-between items-center w-full px-8 py-5 max-w-[1440px] mx-auto gap-4"><a class="text-2xl font-black text-[#0E7C7B] tracking-tighter font-headline shrink-0" href="index.html">Kindred Path</a><div class="desktop-only hidden md:flex items-center gap-6 lg:gap-8"><a class="relative font-headline font-bold tracking-tight text-sm uppercase text-stone-600 hover:text-[#0E7C7B] transition-colors" href="index.html">Home</a><a class="relative font-headline font-bold tracking-tight text-sm uppercase text-stone-600 hover:text-[#0E7C7B] transition-colors" href="about.html">About</a><a class="relative font-headline font-bold tracking-tight text-sm uppercase text-stone-600 hover:text-[#0E7C7B] transition-colors" href="causes.html">Causes</a><a class="relative font-headline font-bold tracking-tight text-sm uppercase text-stone-600 hover:text-[#0E7C7B] transition-colors" href="impact.html">Impact</a><a class="relative font-headline font-bold tracking-tight text-sm uppercase text-stone-600 hover:text-[#0E7C7B] transition-colors" href="events.html">Events</a><a class="relative font-headline font-bold tracking-tight text-sm uppercase text-stone-600 hover:text-[#0E7C7B] transition-colors active-link" href="news.html">News</a><a class="relative font-headline font-bold tracking-tight text-sm uppercase text-stone-600 hover:text-[#0E7C7B] transition-colors" href="get-involved.html">Get Involved</a></div><div class="desktop-only hidden md:flex items-center gap-3 lg:gap-4 font-headline font-bold tracking-tight text-sm uppercase"><a class="px-5 py-2 text-stone-600 hover:bg-teal-50/60 transition-all rounded-full" href="get-involved.html">Volunteer</a><a class="px-6 py-2 bg-gradient-to-br from-primary to-primary-dim text-white rounded-full transition-all duration-300 active:scale-95 shadow-lg shadow-primary/20" href="donate.html">Donate</a></div><div class="mobile-only flex items-center gap-2 md:hidden"><a class="px-4 py-2 bg-gradient-to-br from-primary to-primary-dim text-white rounded-full font-headline font-bold tracking-tight text-xs uppercase" href="donate.html">Donate</a><button aria-expanded="false" aria-label="Toggle navigation menu" class="w-11 h-11 rounded-full bg-surface-container flex flex-col items-center justify-center gap-[5px] shadow-sm" data-menu-toggle="" type="button"><span class="hamburger-line block w-5 h-0.5 bg-on-surface rounded-full"></span><span class="hamburger-line block w-5 h-0.5 bg-on-surface rounded-full"></span><span class="hamburger-line block w-5 h-0.5 bg-on-surface rounded-full"></span></button></div></nav><div class="mobile-nav-panel md:hidden px-4 pb-4 max-w-[1440px] mx-auto" data-mobile-nav=""><div class="bg-surface/90 rounded-[1.5rem] p-3 flex flex-col gap-2 shadow-[0_30px_50px_-30px_rgba(56,56,50,.18)]"><a class="px-4 py-3 rounded-2xl font-headline font-bold tracking-tight text-sm uppercase text-on-surface hover:bg-surface-container transition-colors" href="index.html">Home</a><a class="px-4 py-3 rounded-2xl font-headline font-bold tracking-tight text-sm uppercase text-on-surface hover:bg-surface-container transition-colors" href="about.html">About</a><a class="px-4 py-3 rounded-2xl font-headline font-bold tracking-tight text-sm uppercase text-on-surface hover:bg-surface-container transition-colors" href="causes.html">Causes</a><a class="px-4 py-3 rounded-2xl font-headline font-bold tracking-tight text-sm uppercase text-on-surface hover:bg-surface-container transition-colors" href="impact.html">Impact</a><a class="px-4 py-3 rounded-2xl font-headline font-bold tracking-tight text-sm uppercase text-on-surface hover:bg-surface-container transition-colors" href="events.html">Events</a><a class="px-4 py-3 rounded-2xl font-headline font-bold tracking-tight text-sm uppercase text-white bg-primary transition-colors" href="news.html">News</a><a class="px-4 py-3 rounded-2xl font-headline font-bold tracking-tight text-sm uppercase text-on-surface hover:bg-surface-container transition-colors" href="get-involved.html">Get Involved</a><a class="px-4 py-3 rounded-2xl font-headline font-bold tracking-tight text-sm uppercase text-on-surface hover:bg-surface-container transition-colors" href="donate.html">Donate</a></div></div></header>
+<!-- TopNavBar -->
+
+<main>
+<!-- Editorial Hero Section -->
+<section class="max-w-[1440px] mx-auto px-8 pt-12 pb-24 grid grid-cols-1 lg:grid-cols-12 gap-12 items-end">
+<div class="lg:col-span-7">
+<span class="inline-block px-3 py-1 rounded-full bg-tertiary-container text-on-tertiary-container font-label text-xs font-bold uppercase tracking-widest mb-6">Editor's Pick</span>
+<h1 class="font-headline text-5xl md:text-7xl font-extrabold text-on-surface leading-[1.1] tracking-tight mb-8">
+                    The Silent Pulse of the <span class="text-primary italic">Everglades</span>.
+                </h1>
+<p class="text-xl md:text-2xl text-on-surface-variant leading-relaxed max-w-2xl">
+                    A deep dive into how community-led restoration projects are bringing back indigenous bird species to the wetlands of Florida.
+                </p>
+<div class="mt-10 flex items-center gap-4">
+<div class="w-12 h-12 rounded-full overflow-hidden bg-surface-container">
+<img class="w-full h-full object-cover" data-alt="close-up portrait of a thoughtful older man with grey hair in a natural outdoor setting with soft sunlight" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDSOdXE9BfhhE7ALgw_nIEy_LsVz8h36kqCwvT6VMx1BzIVYHiScJuvlKsX6qIKJpZOO2j9G18MnH4AHtUyklzv_V-jP0ZZMBVjHmvLh_-wgSEAsG1DJS93KN1IVW6LmpMsqFv4_EZ-YsefdQWeZ9g1MnHDjD33wqcV8DT73Ri4-yDBQJ9OJIHWIiQIdZkcg_Ggke6NdQ140XBwEcTwarzofNe4BSx7Gn8N84yupmptICE9G3t-G_8DXfNBxNRONdLf1xLDP4J5fyQ"/>
+</div>
+<div>
+<p class="font-bold text-on-surface">Elena Rodriguez</p>
+<p class="text-sm text-on-surface-variant">Chief Conservator • 8 min read</p>
+</div>
+</div>
+</div>
+<div class="lg:col-span-5 relative group">
+<div class="aspect-[4/5] rounded-xl overflow-hidden shadow-2xl">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="majestic crane standing in shallow swamp waters at dawn with purple and orange misty light" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAsedC5U2zBljmnu3nsN77c3oFfLYmVxUWM_8RrvjcEAdT15fi6tQAdDwWAMo2Wwn-B_bnO2irtweYkeHjyJi1y095Rd7ZgBF2CGJu7G2WPjRs2A_saVSEIhuglzfQH4GYx4kZXqRYaIIL1K49FS5Gkr4wd5NFkVQRBQ-eBWFj5BQzdVlE9Zc8R8Y3yqwklQgm59BGFVgjL-JeKDs31wG5FcJPVF3c830LdksmMiGyNjtJb0yiJnCLHgkzPePiSoFOoH4XEDRqx8YI"/>
+</div>
+<div class="absolute -bottom-6 -left-6 bg-surface-container-lowest p-6 rounded-xl shadow-xl max-w-[240px]">
+<p class="text-tertiary font-bold text-3xl">42%</p>
+<p class="text-sm text-on-surface-variant font-medium">Increase in nesting pairs recorded this season.</p>
+</div>
+</div>
+</section>
+<!-- Category Tabs -->
+<section class="bg-surface-container-low py-8 sticky top-[89px] z-40">
+<div class="max-w-[1440px] mx-auto px-8 flex items-center gap-8 overflow-x-auto no-scrollbar">
+<button class="whitespace-nowrap font-headline font-bold text-primary border-b-2 border-primary pb-2">All Stories</button>
+<button class="whitespace-nowrap font-headline font-medium text-on-surface-variant hover:text-primary transition-colors pb-2">Field Reports</button>
+<button class="whitespace-nowrap font-headline font-medium text-on-surface-variant hover:text-primary transition-colors pb-2">Impact Data</button>
+<button class="whitespace-nowrap font-headline font-medium text-on-surface-variant hover:text-primary transition-colors pb-2">Community Voices</button>
+<button class="whitespace-nowrap font-headline font-medium text-on-surface-variant hover:text-primary transition-colors pb-2">Policy &amp; Advocacy</button>
+<div class="ml-auto flex items-center gap-2">
+<span class="material-symbols-outlined text-on-surface-variant">search</span>
+<input class="bg-transparent border-none focus:ring-0 text-sm font-medium w-40" placeholder="Search archives..." type="text"/>
+</div>
+</div>
+</section>
+<!-- Article Grid (Asymmetric) -->
+<section class="max-w-[1440px] mx-auto px-8 py-24">
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-x-12 gap-y-20">
+<!-- Card 1 -->
+<article class="group">
+<div class="aspect-video rounded-xl overflow-hidden mb-6 bg-surface-container-high relative">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="diverse group of children laughing and learning together in an outdoor classroom in rural Africa" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCspI1PODTq-XZk00BoCq4sVsqvd850yAnHNc8lIJyDQhEaZJ1pSmvCx7klS8bqD24Ggu3yoSZmXAoqqaPnOdqYZ4oFtT9gDx3ykkW_cdpN3HvS0GqTOmCMTkXUV6zLg2B2fntO0nuJBqCXXez0HCI8A5ZXAwcnhpbDIpZtl1gUfxti8BCVBjiBpMQeYx0OUVT9CABcSqWc27gbyXYokv1CEz5cVFnV60V69O1x2w9-lr-_c6UUzWrOsN7hSBnbJdsG4ZERUI2XEdQ"/>
+<div class="absolute top-4 left-4">
+<span class="bg-surface/90 backdrop-blur px-3 py-1 rounded-full text-[10px] font-bold uppercase tracking-tighter text-on-surface">Global Education</span>
+</div>
+</div>
+<h3 class="font-headline text-2xl font-bold leading-tight mb-3 group-hover:text-primary transition-colors">Beyond the Blackboard: Reimagining Rural Literacy</h3>
+<p class="text-on-surface-variant line-clamp-3 mb-6">Traditional schooling models are failing remote communities. Here is how we are bringing digital libraries to the most unreachable corners of the globe.</p>
+<div class="flex items-center justify-between">
+<span class="text-xs font-semibold text-on-surface-variant">Oct 24, 2023</span>
+<a class="text-tertiary flex items-center gap-1 font-bold text-sm hover:underline decoration-2 underline-offset-4" href="#">Read Story <span class="material-symbols-outlined text-sm">arrow_forward</span></a>
+</div>
+</article>
+<!-- Card 2 -->
+<article class="group">
+<div class="aspect-video rounded-xl overflow-hidden mb-6 bg-surface-container-high relative">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="vibrant community garden in the middle of a dense urban environment with lush vegetables and flowers" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDHZRmicYaDiP9XN8GxA5YDsYd9IFeUtjt2r2PV9wDkQQ7mOMLaK4qUIUYXtHtoAE12Ug-l-1k8tDR9nhsEzUXcPBogZlp7SrO3927p6-F3V0bnZhvUYwsunhQheuPe73LQ25EoLMpzW_TtZojy6POaclB3OWT6WAFTmpXjq3xE4beroz5fVSYKd-Xeg33wvpRBsHv8C-QgkduaWIjzNQxpq0X5f8kPKx4v_MrRKrcalKTh_FkvnWflNshE021DxW_DVbbxn3z7B9E"/>
+<div class="absolute top-4 left-4">
+<span class="bg-surface/90 backdrop-blur px-3 py-1 rounded-full text-[10px] font-bold uppercase tracking-tighter text-on-surface">Sustainability</span>
+</div>
+</div>
+<h3 class="font-headline text-2xl font-bold leading-tight mb-3 group-hover:text-primary transition-colors">Urban Oases: The Rise of Micro-Forests</h3>
+<p class="text-on-surface-variant line-clamp-3 mb-6">Cities are heating up. Our latest initiative explores the Miyawaki method of planting dense, fast-growing native forests in city centers.</p>
+<div class="flex items-center justify-between">
+<span class="text-xs font-semibold text-on-surface-variant">Oct 18, 2023</span>
+<a class="text-tertiary flex items-center gap-1 font-bold text-sm hover:underline decoration-2 underline-offset-4" href="#">Read Story <span class="material-symbols-outlined text-sm">arrow_forward</span></a>
+</div>
+</article>
+<!-- Card 3 (Bento-style tall) -->
+<article class="group lg:row-span-2">
+<div class="h-full flex flex-col bg-surface-container-low rounded-2xl p-8">
+<span class="text-secondary font-bold text-xs uppercase tracking-widest mb-4">Live Update</span>
+<h3 class="font-headline text-3xl font-bold leading-tight mb-6">Transparency Report 2023: Where Your Dollars Go.</h3>
+<div class="flex-grow">
+<ul class="space-y-6">
+<li class="flex items-start gap-4">
+<span class="w-8 h-8 rounded-full bg-primary-container flex items-center justify-center text-primary shrink-0">
+<span class="material-symbols-outlined text-sm" data-weight="fill">volunteer_activism</span>
+</span>
+<div>
+<p class="font-bold text-sm">Direct Impact</p>
+<p class="text-xs text-on-surface-variant">88% of all donations fund on-the-ground programs.</p>
+</div>
+</li>
+<li class="flex items-start gap-4">
+<span class="w-8 h-8 rounded-full bg-tertiary-container flex items-center justify-center text-tertiary shrink-0">
+<span class="material-symbols-outlined text-sm" data-weight="fill">eco</span>
+</span>
+<div>
+<p class="font-bold text-sm">Sustainability</p>
+<p class="text-xs text-on-surface-variant">Carbon neutral operations since January 2022.</p>
+</div>
+</li>
+</ul>
+</div>
+<div class="mt-8 pt-8 border-t border-outline-variant/20">
+<img class="w-full h-32 object-cover rounded-lg mb-4 grayscale hover:grayscale-0 transition-all duration-500" data-alt="clean infographic showing growing bar charts and positive data trends with soft green accents" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAqIOTC3ffwtn76OJRUkeC8X4EwLhfdH4v4-5D3ahunE6BHVgmQ3f96snqDe-H_Tuz57lNcTTK0QeLvfaWw5N52qtDRjOBC6VDJbREPBUodGpktXa9IG_iDDuCESwhUDLOayznj05kbcInIaALZmoAcZ_Nbx7s-cAb56mITfdEiVZ9sdIaZFc8zDBcTCCLsmB_NSBY07CGJB0q9To6sF2tetmyOLcvMLdgQ8QvGRYQoUUGTQCeIFCEt2d6fjAl35LenMUsrNFrJfx8"/>
+<button class="w-full py-3 bg-on-surface text-surface rounded-full font-bold text-sm">Download Full PDF</button>
+</div>
+</div>
+</article>
+<!-- Card 4 -->
+<article class="group">
+<div class="aspect-video rounded-xl overflow-hidden mb-6 bg-surface-container-high relative">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="group of volunteers in bright orange vests cleaning up a plastic-filled beach with a turquoise ocean background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBvKfgvkN--f5ndCGjIVUSLwQhCSUJ46L18qfGrDZ8ITHk9Nom2kqs4sw18PNA_DzAtIi66_3GLj_5H-nhF2RNkKZbUnFwWERqxeaJWsrkCOQ2stmrHmSNE5Yvm7KLb1uHM8bD7ZQS9-Agmq8zZqYjscByPGE943TkGooOZhmKp3F6aQrsOs_jEA5W2TQnuKAbSUOVNbkXppVO6u3--wh_nnDV89wFNOXUKE0USpCVfrViPBw9uDiwY7umumVeBQlErkLrJLY0VUTk"/>
+<div class="absolute top-4 left-4">
+<span class="bg-surface/90 backdrop-blur px-3 py-1 rounded-full text-[10px] font-bold uppercase tracking-tighter text-on-surface">Oceans</span>
+</div>
+</div>
+<h3 class="font-headline text-2xl font-bold leading-tight mb-3 group-hover:text-primary transition-colors">The Great Reef Revival</h3>
+<p class="text-on-surface-variant line-clamp-3 mb-6">How 3D printing is helping us rebuild coral structures in the Indo-Pacific faster than ever before.</p>
+<div class="flex items-center justify-between">
+<span class="text-xs font-semibold text-on-surface-variant">Oct 12, 2023</span>
+<a class="text-tertiary flex items-center gap-1 font-bold text-sm hover:underline decoration-2 underline-offset-4" href="#">Read Story <span class="material-symbols-outlined text-sm">arrow_forward</span></a>
+</div>
+</article>
+<!-- Card 5 -->
+<article class="group">
+<div class="aspect-video rounded-xl overflow-hidden mb-6 bg-surface-container-high relative">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="close-up of a local artisan woman's hands weaving a complex colorful textile with sunlight hitting the threads" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCYg6Na2Z4xdWg_KOkdCxefFutsCyIQjxLmeFx7nqCy8KUKo0Qpv0w43lnO_XbSBz3nQM9YoSneqOQHOegiM7YDN_m2F_z7neFQS5Dz_sBA3JTCF65s3cmoxJOWoIqmI624AHf5D6szgEugwX2tgYR_t6IYpq01APYEYWNsZRPWUVz4IT3ks_dr63JRlEEsHNrAozSwzw2ksV2lJ5XZHOWQVWhES4ip5CqPI95zbAdpfj_8OhaaV4TrPcmSqNi4c02V0g_10aDlKkA"/>
+<div class="absolute top-4 left-4">
+<span class="bg-surface/90 backdrop-blur px-3 py-1 rounded-full text-[10px] font-bold uppercase tracking-tighter text-on-surface">Economic Justice</span>
+</div>
+</div>
+<h3 class="font-headline text-2xl font-bold leading-tight mb-3 group-hover:text-primary transition-colors">Thread of Hope: Micro-Loans for Weavers</h3>
+<p class="text-on-surface-variant line-clamp-3 mb-6">Exploring the impact of interest-free capital on traditional weaving cooperatives in the Andes.</p>
+<div class="flex items-center justify-between">
+<span class="text-xs font-semibold text-on-surface-variant">Oct 05, 2023</span>
+<a class="text-tertiary flex items-center gap-1 font-bold text-sm hover:underline decoration-2 underline-offset-4" href="#">Read Story <span class="material-symbols-outlined text-sm">arrow_forward</span></a>
+</div>
+</article>
+</div>
+</section>
+<!-- Newsletter Section -->
+<section class="max-w-[1440px] mx-auto px-8 my-24">
+<div class="bg-primary p-12 md:p-20 rounded-[2rem] relative overflow-hidden">
+<div class="absolute top-0 right-0 w-1/3 h-full opacity-10">
+<svg class="w-full h-full fill-white" viewbox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+<path d="M45.7,-77.4C58.9,-71.2,69.1,-58.5,77.5,-44.7C85.9,-30.9,92.5,-15.5,93.6,0.6C94.7,16.7,90.4,33.5,81.4,47.1C72.4,60.8,58.7,71.4,43.6,78.3C28.4,85.1,11.8,88.2,-4.3,95.7C-20.5,103.2,-36.1,115.1,-49.2,112.9C-62.3,110.6,-72.8,94.2,-80.4,78C-88.1,61.8,-92.9,45.8,-96.2,29.3C-99.4,12.8,-101.1,-4.2,-97,-20C-92.9,-35.8,-83.1,-50.3,-70.5,-58.3C-57.9,-66.3,-42.6,-67.8,-29.1,-73.8C-15.5,-79.8,-3.8,-90.4,10.1,-94.1C24,-97.8,32.4,-83.6,45.7,-77.4Z" transform="translate(100 100)"></path>
+</svg>
+</div>
+<div class="relative z-10 grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+<div>
+<h2 class="font-headline text-4xl md:text-5xl font-extrabold text-on-primary mb-6">Join the Path.</h2>
+<p class="text-primary-fixed text-lg md:text-xl leading-relaxed max-w-md">
+                            Get exclusive field reports, monthly impact updates, and stories of change delivered directly to your inbox.
+                        </p>
+</div>
+<div>
+<form class="flex flex-col sm:flex-row gap-4">
+<input class="flex-grow bg-primary-dim/20 border-primary-fixed/30 text-white placeholder-primary-fixed/60 rounded-full px-8 py-4 focus:ring-2 focus:ring-primary-fixed outline-none" placeholder="Enter your email address" type="email"/>
+<button class="bg-surface text-primary font-bold px-10 py-4 rounded-full hover:bg-surface-container-lowest transition-colors" type="submit">Subscribe</button>
+</form>
+<p class="text-primary-fixed text-xs mt-4 opacity-70">We respect your privacy. Unsubscribe at any time.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Final CTA -->
+<section class="max-w-[1440px] mx-auto px-8 py-24 text-center">
+<div class="max-w-3xl mx-auto">
+<h2 class="font-headline text-4xl font-bold mb-8">Ready to make an impact?</h2>
+<p class="text-on-surface-variant text-lg mb-12">Your support provides the essential tools for communities to thrive. Join thousands of world-changers today.</p>
+<div class="flex flex-col sm:flex-row justify-center gap-6">
+<button class="px-12 py-5 bg-gradient-to-br from-primary to-primary-dim text-on-primary rounded-full font-bold text-lg shadow-lg hover:translate-y-[-2px] transition-transform">Become a Partner</button>
+<button class="px-12 py-5 bg-surface-container-highest text-on-secondary-container rounded-full font-bold text-lg hover:bg-surface-container-high transition-colors">Learn More</button>
+</div>
+</div>
+</section>
+<footer class="site-footer bg-surface-container-low py-16" id="contact"><div class="max-w-[1440px] mx-auto px-8"><div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start"><div class="lg:col-span-4"><a class="text-2xl font-black text-[#0E7C7B] tracking-tighter font-headline inline-block mb-5" href="index.html">Kindred Path</a><p class="text-on-surface-variant max-w-md leading-relaxed">A demo NGO website front end built as a unified, responsive experience with a shared navigation, consistent footer, and connected detail pages.</p><div class="flex flex-wrap gap-3 mt-6"><a class="px-5 py-2 bg-gradient-to-br from-primary to-primary-dim text-white rounded-full font-headline font-bold text-sm uppercase tracking-tight" href="donate.html">Donate</a><a class="px-5 py-2 bg-surface-container text-on-surface rounded-full font-headline font-bold text-sm uppercase tracking-tight" href="get-involved.html">Volunteer</a></div></div><div class="lg:col-span-8 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8"><div><h3 class="font-headline text-base font-extrabold mb-5">Explore</h3><ul class="space-y-3"><li><a class="text-stone-500" href="index.html">Home</a></li><li><a class="text-stone-500" href="about.html">About Us</a></li><li><a class="text-stone-500" href="causes.html">Our Causes</a></li><li><a class="text-stone-500" href="impact.html">Our Impact</a></li></ul></div><div><h3 class="font-headline text-base font-extrabold mb-5">Get Connected</h3><ul class="space-y-3"><li><a class="text-stone-500" href="events.html">Events &amp; Campaigns</a></li><li><a class="text-stone-500" href="news.html">News &amp; Updates</a></li><li><a class="text-stone-500" href="get-involved.html">Get Involved</a></li><li><a class="text-stone-500" href="donate.html">Donate</a></li></ul></div><div><h3 class="font-headline text-base font-extrabold mb-5">Featured Page</h3><ul class="space-y-3"><li><a class="text-stone-500" href="program-details.html">Program Details</a></li></ul></div></div></div><div class="mt-12 pt-6 text-sm text-on-surface-variant flex flex-col md:flex-row gap-3 md:items-center md:justify-between"><p>© 2026 Kindred Path. Demo frontend project.</p><p>Email: hello@kindredpath.org · Phone: +880 1234-567890</p></div></div></footer></main>
+<!-- Footer -->
+
+</body></html>

@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Kindred Path | Events &amp; Campaigns</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;700;800&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "surface-container-highest": "#eae8df",
+              "surface-bright": "#fbffe0",
+              "surface-container": "#f6f3ed",
+              "on-tertiary-container": "#2c6100",
+              "on-tertiary-fixed-variant": "#326c00",
+              "tertiary": "#377205",
+              "inverse-surface": "#0e0e0c",
+              "surface-container-lowest": "#ffffff",
+              "on-primary-fixed-variant": "#006262",
+              "tertiary-fixed-dim": "#a8ed78",
+              "on-primary": "#ffffff",
+              "outline": "#818179",
+              "surface-container-low": "#fcf9f4",
+              "primary-dim": "#006362",
+              "inverse-on-surface": "#9f9d99",
+              "tertiary-fixed": "#b6fb84",
+              "on-secondary": "#ffffff",
+              "on-primary-container": "#005857",
+              "primary": "#00706f",
+              "secondary-dim": "#8b4500",
+              "on-secondary-fixed-variant": "#904800",
+              "surface-tint": "#00706f",
+              "tertiary-container": "#b6fb84",
+              "surface-container-high": "#f0eee6",
+              "on-tertiary": "#ffffff",
+              "on-primary-fixed": "#004343",
+              "surface-dim": "#e4e3d8",
+              "primary-fixed": "#92ecea",
+              "primary-container": "#92ecea",
+              "on-surface": "#383832",
+              "secondary": "#9d4f00",
+              "secondary-fixed": "#ffdcc5",
+              "error": "#b33938",
+              "surface": "#fbffe0",
+              "inverse-primary": "#9ef8f6",
+              "on-secondary-container": "#814000",
+              "on-error": "#ffffff",
+              "surface-variant": "#eae8df",
+              "on-secondary-fixed": "#653100",
+              "secondary-fixed-dim": "#ffcaa6",
+              "error-dim": "#70030f",
+              "on-tertiary-fixed": "#224c00",
+              "secondary-container": "#ffdcc5",
+              "tertiary-dim": "#2e6400",
+              "outline-variant": "#bab9b1",
+              "on-error-container": "#65000b",
+              "error-container": "#f56965",
+              "on-background": "#383832",
+              "on-surface-variant": "#65655e",
+              "background": "#fbffe0",
+              "primary-fixed-dim": "#84dedc"
+            },
+            fontFamily: {
+              "headline": ["Manrope"],
+              "body": ["Plus Jakarta Sans"],
+              "label": ["Plus Jakarta Sans"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      }
+      .glass-card {
+        background: rgba(251, 255, 224, 0.7);
+        backdrop-filter: blur(20px);
+      }
+    </style>
+<link href="assets/shared.css" rel="stylesheet"/><script defer="True" src="assets/shared.js"></script></head>
+<body class="bg-surface font-body text-on-surface antialiased"><header class="site-header"><nav class="flex justify-between items-center w-full px-8 py-5 max-w-[1440px] mx-auto gap-4"><a class="text-2xl font-black text-[#0E7C7B] tracking-tighter font-headline shrink-0" href="index.html">Kindred Path</a><div class="desktop-only hidden md:flex items-center gap-6 lg:gap-8"><a class="relative font-headline font-bold tracking-tight text-sm uppercase text-stone-600 hover:text-[#0E7C7B] transition-colors" href="index.html">Home</a><a class="relative font-headline font-bold tracking-tight text-sm uppercase text-stone-600 hover:text-[#0E7C7B] transition-colors" href="about.html">About</a><a class="relative font-headline font-bold tracking-tight text-sm uppercase text-stone-600 hover:text-[#0E7C7B] transition-colors" href="causes.html">Causes</a><a class="relative font-headline font-bold tracking-tight text-sm uppercase text-stone-600 hover:text-[#0E7C7B] transition-colors" href="impact.html">Impact</a><a class="relative font-headline font-bold tracking-tight text-sm uppercase text-stone-600 hover:text-[#0E7C7B] transition-colors active-link" href="events.html">Events</a><a class="relative font-headline font-bold tracking-tight text-sm uppercase text-stone-600 hover:text-[#0E7C7B] transition-colors" href="news.html">News</a><a class="relative font-headline font-bold tracking-tight text-sm uppercase text-stone-600 hover:text-[#0E7C7B] transition-colors" href="get-involved.html">Get Involved</a></div><div class="desktop-only hidden md:flex items-center gap-3 lg:gap-4 font-headline font-bold tracking-tight text-sm uppercase"><a class="px-5 py-2 text-stone-600 hover:bg-teal-50/60 transition-all rounded-full" href="get-involved.html">Volunteer</a><a class="px-6 py-2 bg-gradient-to-br from-primary to-primary-dim text-white rounded-full transition-all duration-300 active:scale-95 shadow-lg shadow-primary/20" href="donate.html">Donate</a></div><div class="mobile-only flex items-center gap-2 md:hidden"><a class="px-4 py-2 bg-gradient-to-br from-primary to-primary-dim text-white rounded-full font-headline font-bold tracking-tight text-xs uppercase" href="donate.html">Donate</a><button aria-expanded="false" aria-label="Toggle navigation menu" class="w-11 h-11 rounded-full bg-surface-container flex flex-col items-center justify-center gap-[5px] shadow-sm" data-menu-toggle="" type="button"><span class="hamburger-line block w-5 h-0.5 bg-on-surface rounded-full"></span><span class="hamburger-line block w-5 h-0.5 bg-on-surface rounded-full"></span><span class="hamburger-line block w-5 h-0.5 bg-on-surface rounded-full"></span></button></div></nav><div class="mobile-nav-panel md:hidden px-4 pb-4 max-w-[1440px] mx-auto" data-mobile-nav=""><div class="bg-surface/90 rounded-[1.5rem] p-3 flex flex-col gap-2 shadow-[0_30px_50px_-30px_rgba(56,56,50,.18)]"><a class="px-4 py-3 rounded-2xl font-headline font-bold tracking-tight text-sm uppercase text-on-surface hover:bg-surface-container transition-colors" href="index.html">Home</a><a class="px-4 py-3 rounded-2xl font-headline font-bold tracking-tight text-sm uppercase text-on-surface hover:bg-surface-container transition-colors" href="about.html">About</a><a class="px-4 py-3 rounded-2xl font-headline font-bold tracking-tight text-sm uppercase text-on-surface hover:bg-surface-container transition-colors" href="causes.html">Causes</a><a class="px-4 py-3 rounded-2xl font-headline font-bold tracking-tight text-sm uppercase text-on-surface hover:bg-surface-container transition-colors" href="impact.html">Impact</a><a class="px-4 py-3 rounded-2xl font-headline font-bold tracking-tight text-sm uppercase text-white bg-primary transition-colors" href="events.html">Events</a><a class="px-4 py-3 rounded-2xl font-headline font-bold tracking-tight text-sm uppercase text-on-surface hover:bg-surface-container transition-colors" href="news.html">News</a><a class="px-4 py-3 rounded-2xl font-headline font-bold tracking-tight text-sm uppercase text-on-surface hover:bg-surface-container transition-colors" href="get-involved.html">Get Involved</a><a class="px-4 py-3 rounded-2xl font-headline font-bold tracking-tight text-sm uppercase text-on-surface hover:bg-surface-container transition-colors" href="donate.html">Donate</a></div></div></header>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<main><!-- TopNavBar --><!-- Hero Section --><header class="relative px-8 pt-16 pb-32 max-w-[1440px] mx-auto overflow-hidden">
+<div class="grid lg:grid-cols-2 gap-16 items-center">
+<div class="z-10">
+<span class="inline-block px-4 py-1.5 rounded-full bg-tertiary-container text-on-tertiary-container text-xs font-bold uppercase tracking-widest mb-6">Upcoming Events</span>
+<h1 class="font-headline font-extrabold text-6xl lg:text-8xl tracking-tighter leading-[0.9] text-on-surface mb-8">
+                    Moments that <span class="text-primary italic">shape</span> history.
+                </h1>
+<p class="text-xl text-on-surface-variant max-w-lg mb-12 leading-relaxed">
+                    Join a global community of change-makers. From local workshops to international summits, explore how you can contribute to our living archive of human impact.
+                </p>
+<div class="flex flex-wrap gap-4">
+<a class="px-8 py-4 rounded-full bg-primary text-on-primary font-bold flex items-center gap-2 hover:bg-primary-dim transition-all" href="#calendar">
+                        Explore Calendar
+                        <span class="material-symbols-outlined" data-icon="arrow_forward">arrow_forward</span>
+</a>
+<a class="px-8 py-4 rounded-full border border-outline-variant text-on-surface font-bold hover:bg-surface-container-low transition-all" href="#featured">
+                        Active Campaigns
+                    </a>
+</div>
+</div>
+<div class="relative">
+<div class="aspect-[4/5] rounded-[2rem] overflow-hidden shadow-2xl rotate-3 scale-95 hover:rotate-0 hover:scale-100 transition-transform duration-700">
+<img class="w-full h-full object-cover" data-alt="diverse group of community volunteers laughing and working together in a sun-drenched urban garden during golden hour" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDYk-wIUWdFlsd6lBxYf6VdwzasrzKaxwExU7HUb7TnHjsFTa5XlvnXPPnOiDILwrT8JEuZwM8beHQoj4Sa6dKLLBIT71YP6Z27Nt3WaC3ZVEbTv93JdHaQ7TQiqR9bkd9EwAi44xCFLS7UXiK1cboz4fFkUQv9c_Y77kJHzlfO9jsyCocSibC8qb2UBCQkslZGd4R0rWKmxKD-zHM7lR38yE_J1iOPakTFrLaO0yj9G-PUOv79ksPtq8hqyNwPOqo-PXmnvn31D7w"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/40 to-transparent"></div>
+</div>
+<!-- Floating Metric Card -->
+<div class="absolute -bottom-8 -left-8 glass-card p-8 rounded-xl shadow-xl max-w-xs">
+<div class="flex items-center gap-4 mb-4">
+<div class="w-12 h-12 rounded-full bg-secondary-container flex items-center justify-center">
+<span class="material-symbols-outlined text-on-secondary-container" data-icon="groups">groups</span>
+</div>
+<div>
+<div class="text-2xl font-black font-headline text-on-surface">12.4k</div>
+<div class="text-xs uppercase tracking-tighter text-on-surface-variant font-bold">Active Members</div>
+</div>
+</div>
+<p class="text-sm text-on-surface-variant italic">"We don't just attend events; we build movements together."</p>
+</div>
+</div>
+</div>
+</header><!-- Featured Campaign Banner --><section class="px-8 py-20 bg-surface-container" id="featured">
+<div class="max-w-[1440px] mx-auto">
+<div class="relative w-full rounded-[2.5rem] overflow-hidden min-h-[500px] flex items-end">
+<img class="absolute inset-0 w-full h-full object-cover" data-alt="wide landscape shot of a dry riverbed being revitalized with new saplings, soft atmospheric lighting and high contrast" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCeAYKSwBAhLZGHRyjwmFBSNupzYOU-gM5xBQMsWa1XeJcyVEV_rShi17Idjtfs_a7XmMGIqFfRtFELytme-y4xgSoWzlxA3tQiTpiEUwFahp14sYahPWpdqOrJaUsruZbxwlb2BiGPho8ZrjIP9HjELThO_mp45Iv3HHXEJEqr8KetgirHWn70NBpcYXTb8teyP4B2WxO--SCzcBATPTzdgXpbsAnx8fBVR6R7l9T7LceBeT5NG96DTUS69llhqsmcNjSgoGO6RYM"/>
+<div class="absolute inset-0 bg-gradient-to-r from-[#0E7C7B]/90 via-[#0E7C7B]/40 to-transparent"></div>
+<div class="relative z-10 p-12 lg:p-20 max-w-2xl text-on-primary">
+<span class="text-secondary-fixed font-bold uppercase tracking-[0.2em] text-sm mb-4 block">Major Campaign 2024</span>
+<h2 class="font-headline text-5xl font-black tracking-tight mb-6">The Blue Lung Initiative</h2>
+<p class="text-lg text-primary-fixed mb-8 leading-relaxed">
+                        Restoring 500 coastal ecosystems by year-end. Your participation provides the literal breath of life to these fragile habitats.
+                    </p>
+<div class="w-full bg-primary-dim/30 h-2 rounded-full mb-4">
+<div class="bg-secondary-fixed w-[72%] h-full rounded-full"></div>
+</div>
+<div class="flex justify-between text-sm font-bold mb-8">
+<span>$720,000 Raised</span>
+<span>Goal: $1M</span>
+</div>
+<button class="px-10 py-4 bg-secondary text-on-secondary rounded-full font-bold hover:bg-secondary-dim transition-all flex items-center gap-3">
+                        Join the Campaign
+                        <span class="material-symbols-outlined" data-icon="volunteer_activism">volunteer_activism</span>
+</button>
+</div>
+</div>
+</div>
+</section><!-- Event Card Grid --><section class="px-8 py-32 max-w-[1440px] mx-auto">
+<div class="flex flex-col md:flex-row justify-between items-end mb-16 gap-8">
+<div>
+<h2 class="font-headline text-5xl font-extrabold tracking-tighter text-on-surface">Upcoming Gatherings</h2>
+<p class="text-on-surface-variant mt-4 text-lg">Mark your calendar for collective action.</p>
+</div>
+<div class="flex gap-4">
+<button class="p-4 rounded-full bg-surface-container-high hover:bg-primary-container transition-all">
+<span class="material-symbols-outlined" data-icon="filter_list">filter_list</span>
+</button>
+<div class="flex bg-surface-container rounded-full p-1">
+<button class="px-6 py-2 rounded-full bg-white shadow-sm font-bold text-sm">All</button>
+<button class="px-6 py-2 rounded-full font-bold text-sm text-on-surface-variant hover:text-on-surface">Workshops</button>
+<button class="px-6 py-2 rounded-full font-bold text-sm text-on-surface-variant hover:text-on-surface">Summits</button>
+</div>
+</div>
+</div>
+<div class="grid md:grid-cols-2 lg:grid-cols-3 gap-10">
+<!-- Event 1 -->
+<div class="group bg-surface-container-low rounded-[2rem] p-4 transition-all hover:bg-white hover:shadow-xl hover:-translate-y-2">
+<div class="relative h-64 rounded-[1.5rem] overflow-hidden mb-6">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="close up of hands planting a small green sprout into rich dark soil, focus on the fingers and plant texture" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC17WTL9gEqpJDJ02aQXBhxe1PsSA_wEvyG-GQuvBXVWgaabsWwFTLHRK5pngX71FdMTZUwrs_3Qko5EHOkP9Zll9Zohq-P5IWUgmtiKa-Leb6sTvXt8FIoMfJa34qNb_8pj6k_IZsXBj71hkhJBnk9r0IB-1jdfQfhweOTxVZ4LooDeL7-J75BAgqM99zDVTXiD9LlWpUkps0JETDwGLNZUFHNFMeIBi8rTrVbs3ue2jfJ5emjnUIawkNkQSilz1TtwsyyPvAblng"/>
+<div class="absolute top-4 left-4 flex flex-col items-center bg-white rounded-2xl p-3 shadow-lg min-w-[60px]">
+<span class="text-2xl font-black font-headline text-primary">24</span>
+<span class="text-[10px] font-black uppercase text-on-surface-variant">OCT</span>
+</div>
+</div>
+<div class="px-4 pb-4">
+<div class="flex items-center gap-2 text-tertiary font-bold text-xs uppercase tracking-widest mb-3">
+<span class="material-symbols-outlined text-sm" data-icon="location_on">location_on</span>
+                        Portland, OR
+                    </div>
+<h3 class="font-headline text-2xl font-extrabold mb-4 group-hover:text-primary transition-colors">Roots of Resilience Workshop</h3>
+<p class="text-on-surface-variant text-sm mb-8 line-clamp-2">Learn permaculture techniques to foster food security in urban environments with our lead ecologists.</p>
+<button class="w-full py-4 rounded-xl border border-outline-variant font-bold text-on-surface group-hover:bg-primary group-hover:text-on-primary group-hover:border-primary transition-all flex justify-center items-center gap-2">
+                        Register Now
+                        <span class="material-symbols-outlined" data-icon="arrow_outward">arrow_outward</span>
+</button>
+</div>
+</div>
+<!-- Event 2 -->
+<div class="group bg-surface-container-low rounded-[2rem] p-4 transition-all hover:bg-white hover:shadow-xl hover:-translate-y-2">
+<div class="relative h-64 rounded-[1.5rem] overflow-hidden mb-6">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="people sitting in a creative circle during a meeting with post-it notes and sketches, warm indoor evening lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBdo5bWUt_e_Fir_tR6khw4vCJ00FjWHBFnM0wJR6lm7gwPehCDTY4hOJwtvuEzGopcpjuCUx0f3OG-_mASaH-4ehTgslAbWWKOphzA33NZIOeyYX8OJs80c6fUuH9BC_dX0xnWe9a9mhOEK4JGdnOwoYu51E78CBl_AjNtYM-Sn1bcvJbgpXricGE4eLbNmPgJCoUD8z_e-U9iWspFwTwD2R3mtLuFL5kRu5S_HUyYrXzzX6H08L7RzglCk4H835hKpLvmwAxgKIs"/>
+<div class="absolute top-4 left-4 flex flex-col items-center bg-white rounded-2xl p-3 shadow-lg min-w-[60px]">
+<span class="text-2xl font-black font-headline text-primary">02</span>
+<span class="text-[10px] font-black uppercase text-on-surface-variant">NOV</span>
+</div>
+</div>
+<div class="px-4 pb-4">
+<div class="flex items-center gap-2 text-tertiary font-bold text-xs uppercase tracking-widest mb-3">
+<span class="material-symbols-outlined text-sm" data-icon="videocam">videocam</span>
+                        Virtual Summit
+                    </div>
+<h3 class="font-headline text-2xl font-extrabold mb-4 group-hover:text-primary transition-colors">Voices of the Living Archive</h3>
+<p class="text-on-surface-variant text-sm mb-8 line-clamp-2">A global roundtable featuring storytellers from 14 countries sharing local impact narratives.</p>
+<button class="w-full py-4 rounded-xl border border-outline-variant font-bold text-on-surface group-hover:bg-primary group-hover:text-on-primary group-hover:border-primary transition-all flex justify-center items-center gap-2">
+                        Get Link
+                        <span class="material-symbols-outlined" data-icon="arrow_outward">arrow_outward</span>
+</button>
+</div>
+</div>
+<!-- Event 3 -->
+<div class="group bg-surface-container-low rounded-[2rem] p-4 transition-all hover:bg-white hover:shadow-xl hover:-translate-y-2">
+<div class="relative h-64 rounded-[1.5rem] overflow-hidden mb-6">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="high angle view of a community street festival with colorful flags and people dancing, vibrant and energetic mood" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCdrL3NMfuBqjLx3oOM7E2qf5l3Qpbg_Oof-Hi_dTFP7Hxoi818qfwU-fzCvw2oxBGjhKk-oer6aOaf4KMPKH2UaI1-Ng60vnqeGH3nQF1yafjhUgXtR4aE1H1saLk8aCxPUkidIljyfBgQoH-9-yl-2GYN4Hzhri7SqVvd31WPV3CnU_ILJHTuk0NZsZYyEvkfK4Mt5Kk3_6tYsm0ni3YiIKTReINDDHpTWSth9XL2DlSQod42cFUtjEx0UH8TqZCpGmLkdvZjgWU"/>
+<div class="absolute top-4 left-4 flex flex-col items-center bg-white rounded-2xl p-3 shadow-lg min-w-[60px]">
+<span class="text-2xl font-black font-headline text-primary">15</span>
+<span class="text-[10px] font-black uppercase text-on-surface-variant">NOV</span>
+</div>
+</div>
+<div class="px-4 pb-4">
+<div class="flex items-center gap-2 text-tertiary font-bold text-xs uppercase tracking-widest mb-3">
+<span class="material-symbols-outlined text-sm" data-icon="location_on">location_on</span>
+                        London, UK
+                    </div>
+<h3 class="font-headline text-2xl font-extrabold mb-4 group-hover:text-primary transition-colors">Kindred Path Gala Night</h3>
+<p class="text-on-surface-variant text-sm mb-8 line-clamp-2">An evening of celebration, live auctions, and the reveal of our annual human impact report.</p>
+<button class="w-full py-4 rounded-xl border border-outline-variant font-bold text-on-surface group-hover:bg-primary group-hover:text-on-primary group-hover:border-primary transition-all flex justify-center items-center gap-2">
+                        Reserve Seat
+                        <span class="material-symbols-outlined" data-icon="arrow_outward">arrow_outward</span>
+</button>
+</div>
+</div>
+</div>
+</section><!-- Campaign Highlights (Bento) --><section class="px-8 py-32 bg-surface-container">
+<div class="max-w-[1440px] mx-auto">
+<h2 class="font-headline text-5xl font-extrabold tracking-tighter text-on-surface mb-16">Campaign Spotlight</h2>
+<div class="grid grid-cols-1 md:grid-cols-12 gap-6 h-auto md:h-[600px]">
+<div class="md:col-span-8 relative rounded-3xl overflow-hidden group">
+<img class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="clean energy solar farm panels in a field at dusk with a soft purple and blue sky" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCncQLAafGGiNELRKTViM82F6LpYPAb7_7BZdan8t1U_F85TBUTtCKQtV9kk3tjGMnqPd4mtR4RQTbFyr1P5KRscjcw2WuFXkqMEx3FNl5OOxlIXV6SL9tesJLweia3dLFe-8KwJG3H_ZUA3OREeqGYq4TEDtbCcmiIPilct1nzs2vX5MdVdicj_cP9Vz_q-qZkPw3ior8S9JwlFlk3yzTxcX5bmpKyzKJAtXVtcAZ3_Vw52o_do3re8Rd8k_BsMaOEPhn909iADwI"/>
+<div class="absolute inset-0 bg-black/30 group-hover:bg-black/20 transition-all"></div>
+<div class="absolute bottom-0 left-0 p-12 text-on-primary">
+<span class="bg-primary px-4 py-1 rounded-full text-xs font-bold mb-4 inline-block">Renewable Future</span>
+<h3 class="text-4xl font-black font-headline mb-4">The Solar Village Project</h3>
+<p class="max-w-md text-primary-fixed mb-6">Empowering 20 remote villages with sustainable energy grids by 2025.</p>
+<a class="font-bold flex items-center gap-2 hover:translate-x-2 transition-transform" href="#">View Details <span class="material-symbols-outlined" data-icon="trending_flat">trending_flat</span></a>
+</div>
+</div>
+<div class="md:col-span-4 bg-tertiary rounded-3xl p-10 flex flex-col justify-between text-on-tertiary">
+<div>
+<span class="material-symbols-outlined text-4xl mb-6" data-icon="star">star</span>
+<h3 class="text-3xl font-black font-headline mb-4">Direct Impact</h3>
+<p class="opacity-80 leading-relaxed">92% of all campaign contributions go directly to field operations and community leads.</p>
+</div>
+<div class="pt-8">
+<div class="text-5xl font-black font-headline">92%</div>
+<div class="text-sm font-bold uppercase tracking-widest mt-2">Transparency Score</div>
+</div>
+</div>
+<div class="md:col-span-4 bg-secondary-container rounded-3xl p-8 flex items-center gap-6">
+<div class="w-16 h-16 rounded-2xl bg-secondary flex items-center justify-center flex-shrink-0">
+<span class="material-symbols-outlined text-on-secondary" data-icon="handshake">handshake</span>
+</div>
+<div>
+<div class="font-headline font-black text-xl text-on-secondary-container">250+ Partners</div>
+<p class="text-sm text-on-secondary-container/80">Collaborating with global NGOs and local grassroots orgs.</p>
+</div>
+</div>
+<div class="md:col-span-8 relative rounded-3xl overflow-hidden group">
+<img class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="close up of children's hands holding books in an outdoor library setting, soft focus and joyful colors" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA9i5XBXK-oRyfr-0Q72eMUXqrFAmRdsjHwPF3QvmjBKdSDXjJhQf0I3lEfGKWhWMraZvpNTEsO8hT2qTk8QZWbf3aFwaGFEC7EYcZ_eJDVCcF-KJX2BW-9zQlcUy4n3iBW_gXBeKdu3AgCnFoJmEzWwjIQ9fJ4EmKMYrFt-jYxQZmgOVbcu2S-xIdDwVTXbAzdiMd6pCEW0f-w7swN7w9wpphpX029N0Z6Qmsq_JYRWsOPHONidN1DuwlgMZAAuTaHthzKDww8YHQ"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+<div class="absolute bottom-0 p-8 text-on-primary w-full flex justify-between items-end">
+<div>
+<h4 class="font-headline font-black text-2xl">Education for All</h4>
+<p class="text-sm opacity-80">Opening 10 new digital libraries this winter.</p>
+</div>
+<button class="bg-white/20 backdrop-blur-md p-4 rounded-full hover:bg-white/40 transition-all">
+<span class="material-symbols-outlined" data-icon="add">add</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</section><!-- Calendar / Timeline Section --><section class="px-8 py-32 max-w-[1000px] mx-auto" id="calendar">
+<div class="text-center mb-20">
+<h2 class="font-headline text-5xl font-extrabold tracking-tighter text-on-surface mb-6">Upcoming Milestones</h2>
+<p class="text-on-surface-variant max-w-xl mx-auto">The path forward is paved with collective efforts. See what's coming next in our journey together.</p>
+</div>
+<div class="space-y-0">
+<!-- Timeline Item 1 -->
+<div class="relative pl-12 pb-16 border-l-2 border-primary-container last:border-0 last:pb-0 group">
+<div class="absolute -left-[9px] top-0 w-4 h-4 rounded-full bg-primary border-4 border-surface group-hover:scale-150 transition-transform"></div>
+<div class="flex flex-col md:flex-row gap-8 items-start">
+<div class="md:w-32 flex-shrink-0">
+<div class="text-sm font-black uppercase text-on-surface-variant">Dec 12</div>
+<div class="text-xs font-bold text-tertiary mt-1">2024</div>
+</div>
+<div class="flex-grow">
+<h4 class="font-headline text-2xl font-bold mb-3">Impact Audit Release</h4>
+<p class="text-on-surface-variant leading-relaxed">Public release of our comprehensive 2024 impact metrics and financial audit, ensuring full transparency to our community.</p>
+</div>
+</div>
+</div>
+<!-- Timeline Item 2 -->
+<div class="relative pl-12 pb-16 border-l-2 border-primary-container last:border-0 last:pb-0 group">
+<div class="absolute -left-[9px] top-0 w-4 h-4 rounded-full bg-primary border-4 border-surface group-hover:scale-150 transition-transform"></div>
+<div class="flex flex-col md:flex-row gap-8 items-start">
+<div class="md:w-32 flex-shrink-0">
+<div class="text-sm font-black uppercase text-on-surface-variant">Jan 05</div>
+<div class="text-xs font-bold text-tertiary mt-1">2025</div>
+</div>
+<div class="flex-grow">
+<h4 class="font-headline text-2xl font-bold mb-3">New Chapter Launch: SE Asia</h4>
+<p class="text-on-surface-variant leading-relaxed">Expanding our operations into Southeast Asia with a focus on sustainable urban resilience and clean water access.</p>
+</div>
+</div>
+</div>
+<!-- Timeline Item 3 -->
+<div class="relative pl-12 pb-16 border-l-2 border-primary-container last:border-0 last:pb-0 group">
+<div class="absolute -left-[9px] top-0 w-4 h-4 rounded-full bg-primary border-4 border-surface group-hover:scale-150 transition-transform"></div>
+<div class="flex flex-col md:flex-row gap-8 items-start">
+<div class="md:w-32 flex-shrink-0">
+<div class="text-sm font-black uppercase text-on-surface-variant">Feb 20</div>
+<div class="text-xs font-bold text-tertiary mt-1">2025</div>
+</div>
+<div class="flex-grow">
+<h4 class="font-headline text-2xl font-bold mb-3">Annual Global Summit</h4>
+<p class="text-on-surface-variant leading-relaxed">Our largest gathering of the year. Three days of workshops, networking, and strategy for the 2025-2030 road map.</p>
+</div>
+</div>
+</div>
+</div>
+</section><!-- Registration CTA --><section class="px-8 py-20">
+<div class="max-w-[1440px] mx-auto bg-[#0E7C7B] rounded-[3rem] p-12 md:p-24 relative overflow-hidden">
+<!-- Decorative Grain -->
+<div class="absolute inset-0 opacity-10 pointer-events-none" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCxY-CrSRCBLVt2m9QFS74SYCxXccZoLFIcUrHPLQtETu4zVGTss1RzmH9ijCrJ4uWoWQbmh50w4f8UtLpuulOQLBC-eA3c_RIOOKo8B_dKNgTJvS-cqfraQW-p5V5k4aWaPz2oUPIIcjt8fuw2u9exWIOgj0ngymjeras1vmGfEFmSft5ijKadp6Q8baNQ2vX1m5MzSdIpgHMxqHoLtcyplzWqVM8lcsSbPV8SJLETsTR_14pochGpR2YJrLzph7pIMuwd09T0p-Q');"></div>
+<div class="relative z-10 flex flex-col items-center text-center max-w-3xl mx-auto text-on-primary">
+<h2 class="font-headline text-5xl md:text-7xl font-black tracking-tight mb-8">Ready to walk the path with us?</h2>
+<p class="text-xl opacity-80 mb-12">Whether you give time, resources, or your voice, your presence matters. Sign up for our event newsletter to never miss a moment.</p>
+<form class="w-full flex flex-col md:flex-row gap-4">
+<input class="flex-grow bg-white/10 border border-white/20 rounded-full px-8 py-5 text-on-primary placeholder:text-white/50 focus:outline-none focus:ring-2 focus:ring-secondary-fixed transition-all" placeholder="Enter your email address" type="email"/>
+<button class="bg-secondary px-10 py-5 rounded-full font-bold hover:bg-secondary-dim transition-all whitespace-nowrap">Join Movement</button>
+</form>
+<p class="mt-6 text-sm opacity-60">Joining implies acceptance of our community guidelines and privacy policy.</p>
+</div>
+</div>
+</section><!-- Footer --><footer class="site-footer bg-surface-container-low py-16" id="contact"><div class="max-w-[1440px] mx-auto px-8"><div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start"><div class="lg:col-span-4"><a class="text-2xl font-black text-[#0E7C7B] tracking-tighter font-headline inline-block mb-5" href="index.html">Kindred Path</a><p class="text-on-surface-variant max-w-md leading-relaxed">A demo NGO website front end built as a unified, responsive experience with a shared navigation, consistent footer, and connected detail pages.</p><div class="flex flex-wrap gap-3 mt-6"><a class="px-5 py-2 bg-gradient-to-br from-primary to-primary-dim text-white rounded-full font-headline font-bold text-sm uppercase tracking-tight" href="donate.html">Donate</a><a class="px-5 py-2 bg-surface-container text-on-surface rounded-full font-headline font-bold text-sm uppercase tracking-tight" href="get-involved.html">Volunteer</a></div></div><div class="lg:col-span-8 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8"><div><h3 class="font-headline text-base font-extrabold mb-5">Explore</h3><ul class="space-y-3"><li><a class="text-stone-500" href="index.html">Home</a></li><li><a class="text-stone-500" href="about.html">About Us</a></li><li><a class="text-stone-500" href="causes.html">Our Causes</a></li><li><a class="text-stone-500" href="impact.html">Our Impact</a></li></ul></div><div><h3 class="font-headline text-base font-extrabold mb-5">Get Connected</h3><ul class="space-y-3"><li><a class="text-stone-500" href="events.html">Events &amp; Campaigns</a></li><li><a class="text-stone-500" href="news.html">News &amp; Updates</a></li><li><a class="text-stone-500" href="get-involved.html">Get Involved</a></li><li><a class="text-stone-500" href="donate.html">Donate</a></li></ul></div><div><h3 class="font-headline text-base font-extrabold mb-5">Featured Page</h3><ul class="space-y-3"><li><a class="text-stone-500" href="program-details.html">Program Details</a></li></ul></div></div></div><div class="mt-12 pt-6 text-sm text-on-surface-variant flex flex-col md:flex-row gap-3 md:items-center md:justify-between"><p>© 2026 Kindred Path. Demo frontend project.</p><p>Email: hello@kindredpath.org · Phone: +880 1234-567890</p></div></div></footer></main></body></html>
